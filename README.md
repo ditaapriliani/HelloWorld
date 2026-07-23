@@ -60,7 +60,7 @@ HelloWorldAndroid/
 ---
 
 ## 📸 Screenshot Aplikasi
-<p align="center"> <img width="1080" height="2340" alt="preview" src="https://github.com/user-attachments/assets/4be47587-5d59-49d0-bb58-6ce0892d62f5" /> </p>
+<p align="center"> <img width="250" alt="preview" src="https://github.com/user-attachments/assets/4be47587-5d59-49d0-bb58-6ce0892d62f5" /> </p>
 
 ---
 
