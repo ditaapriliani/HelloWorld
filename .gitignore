@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Kotlin
+.kotlin/
+
+# Android Studio
+.idea/caches/
+.idea/libraries/
+.idea/workspace.xml
+
+# Local SDK
+local.properties
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
